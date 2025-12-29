@@ -1,0 +1,33 @@
+{
+  "name": "teen-opps",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "13.4.7",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "next-auth": "4.22.1",
+    "formidable": "2.0.2",
+    "pdf-parse": "1.1.1",
+    "mammoth": "1.4.21"
+  },
+  "optionalDependencies": {
+    "@supabase/supabase-js": "2.27.0"
+  },
+  "dependencies": {
+    "csv-parse": "5.4.0"
+  }
+  "devDependencies": {
+    "typescript": "5.2.2",
+    "@types/react": "18.2.21",
+    "@types/node": "20.4.2",
+    "eslint": "8.44.0",
+    "eslint-config-next": "13.4.7"
+  }
+}

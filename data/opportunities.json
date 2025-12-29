@@ -1,0 +1,57 @@
+[
+  {
+    "id": "opp-1",
+    "title": "After-school Tutoring Volunteer",
+    "type": "volunteer",
+    "description": "Help younger students with math and reading for 2 hours/week.",
+    "minAge": 13,
+    "maxAge": 17,
+    "location": "Any",
+    "skills": ["communication", "patience", "math basics"],
+    "remote": false
+  },
+  {
+    "id": "opp-2",
+    "title": "Junior Coding Club Assistant",
+    "type": "part-time",
+    "description": "Assist in running beginner coding workshops for kids.",
+    "minAge": 14,
+    "maxAge": 17,
+    "location": "Any",
+    "skills": ["javascript", "html", "teaching"],
+    "remote": true
+  },
+  {
+    "id": "opp-3",
+    "title": "Local Library Intern",
+    "type": "internship",
+    "description": "Help catalog books, assist with events, learn hospitality skills.",
+    "minAge": 12,
+    "maxAge": 17,
+    "location": "Local",
+    "skills": ["organization", "customer service"],
+    "remote": false
+  },
+  {
+    "id": "opp-4",
+    "title": "Youth Social Media Helper",
+    "type": "paid-part-time",
+    "description": "Create and schedule simple social posts for a community group.",
+    "minAge": 15,
+    "maxAge": 17,
+    "location": "Remote",
+    "skills": ["social media", "graphic design", "writing"],
+    "remote": true
+  },
+  {
+    "id": "opp-5",
+    "title": "Community Garden Volunteer",
+    "type": "volunteer",
+    "description": "Help maintain garden beds and learn about horticulture.",
+    "minAge": 12,
+    "maxAge": 17,
+    "location": "Local",
+    "skills": ["gardening", "teamwork"],
+    "remote": false
+  }
+]
