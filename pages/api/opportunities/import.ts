@@ -6,6 +6,7 @@ import { parse } from 'csv-parse/sync';
 import { getServerSession } from 'next-auth/next';
 import { authOptions } from '../auth/[...nextauth]';
 import { getEmbedding } from '../../../lib/embeddings';
+import { moderateText } from '../../../lib/moderation';
 
 export const config = { api: { bodyParser: false } };
 
@@ -60,6 +61,17 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
           skills,
           remote,
         };
+
+        // moderate description and title
+        try {
+          const mod = await moderateText([opp.title, opp.description].join('\n'));
+          if (!mod.safe) {
+            (opp as any).flagged = true;
+            (opp as any).flagReasons = mod.reasons;
+          }
+        } catch (e) {
+          // ignore moderation errors
+        }
 
         existing.push(opp);
 

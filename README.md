@@ -40,6 +40,21 @@ Embeddings (optional semantic recommendations):
 
 - This requires `OPENAI_API_KEY` set in `.env.local`. The endpoint writes `data/opportunities_embeddings.json`.
 
+Async embedding worker:
+
+- To enqueue single items for embedding (instead of recalculating the whole dataset), send POST to:
+
+	- `POST /api/embeddings/enqueue` with JSON body `{ id, text }` (authenticated).
+
+- Run the worker to process the queue manually:
+
+	```bash
+	node scripts/process_embeddings.js
+	```
+
+	The worker reads `data/embed_queue.json`, computes embeddings using `OPENAI_API_KEY`, writes results to `data/opportunities_embeddings.json`, and updates job statuses in the queue file.
+
+
 Notes:
 - This starter stores profile info locally at `data/users.json`. For production, replace with a proper database and file storage (Supabase/Firebase/AWS S3).
 
